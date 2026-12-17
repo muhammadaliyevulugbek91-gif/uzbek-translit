@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uzbek-translit"
+version = "0.1.0"
+description = "O'zbek lotin <-> kirill o'giruvchi (Uzbek Latin <-> Cyrillic transliteration)"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+keywords = ["uzbek", "transliteration", "cyrillic", "latin", "nlp", "o'zbek"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Uzbek",
+    "Topic :: Text Processing :: Linguistic",
+]
+
+[project.scripts]
+uzbek-translit = "uzbek_translit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
